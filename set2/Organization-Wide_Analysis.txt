@@ -1,0 +1,9 @@
+On-Demand Analysis Service
+Design an application that lets a user request AI-assisted analysis of a GitHub repository.
+Your design should address the following:
+•	Accept a repository-analysis request and retrieve relevant code from GitHub.
+•	Send selected context to an Azure-hosted AI model.
+•	Allow the user to check job status and view results.
+•	Handle invalid model output and temporary service failures.
+Draw your architecture or flow on a whiteboard or in draw.io. Explain the end-to-end flow, major components, technology choices, and tradeoffs.
+Assume the team provides the analysis instructions and expected result format. You do not need to identify security vulnerabilities.
