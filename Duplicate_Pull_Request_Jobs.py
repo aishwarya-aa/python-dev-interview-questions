@@ -20,3 +20,6 @@ handle_event("payments-api", "commit-101")
 handle_event("payments-api", "commit-101")
 handle_event("payments-api", "commit-102")
 print("Jobs:", jobs)
+
+
+# Expected behavior: The first event should create a job, the second should be treated as a duplicate, and the third should create a new job.
