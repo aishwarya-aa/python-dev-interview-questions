@@ -1,6 +1,6 @@
 # Duplicate Pull Request Jobs
 # The code below handles pull request events. Each repository and commit combination should be queued only once.
-Identify and fix the issue(s). Explain your reasoning and how you would verify the solution.
+# Identify and fix the issue(s). Explain your reasoning and how you would verify the solution.
 processed = set()
 jobs = []
 
