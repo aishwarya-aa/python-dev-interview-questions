@@ -1,0 +1,9 @@
+Organization-Wide Analysis
+Design an application that analyzes code across repositories in a GitHub organization using an Azure-hosted AI model.
+Your design should address the following:
+•	Discover repositories that the application is authorized to access.
+•	Start an analysis for each repository and track progress and results.
+•	Handle large repositories and temporary failures.
+•	Allow a user to see which analyses are running, completed, or failed.
+Draw your architecture or flow on a whiteboard or in draw.io. Explain the end-to-end flow, major components, technology choices, and tradeoffs.
+Assume the team provides the analysis instructions and expected result format. You do not need to identify security vulnerabilities.
